@@ -13,7 +13,7 @@ A hand-drawn style animated short made in code.
 
 ## Output
 
-[![Hand-Drawn Style Animation](https://files.evalcases.com/cases/hand-drawn-style-animation/cover-931d1a26ba8c.jpg)](https://www.evalcases.com/cases/hand-drawn-style-animation)
+[![Hand-Drawn Style Animation](../assets/hand-drawn-style-animation.jpg)](https://www.evalcases.com/cases/hand-drawn-style-animation)
 
 ▶ [See the result on EvalCases](https://www.evalcases.com/cases/hand-drawn-style-animation)
 
