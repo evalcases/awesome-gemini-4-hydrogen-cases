@@ -1,6 +1,6 @@
 # Modular Koi Garden
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/modular-koi-garden
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/modular-koi-garden
 
 A koi garden scene built module by module across 20 prompts inside the Gemini app.
 
@@ -16,11 +16,11 @@ A koi garden scene built module by module across 20 prompts inside the Gemini ap
 
 [![Modular Koi Garden](https://files.evalcases.com/cases/modular-koi-garden/cover-2079a4886b67.jpg)](https://www.evalcases.com/cases/modular-koi-garden)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/modular-koi-garden)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/modular-koi-garden)
 
 **Note:** Via @IamEmily2050 on X. 20 modules, one prompt each (90-270 s per prompt), in the Gemini app.
 
 ---
-[Original post](https://x.com/IamEmily2050/status/2120951069874532806) by @IamEmily2050 · added to EvalCases on 2026-11-12 · [View on evalcases.com](https://www.evalcases.com/cases/modular-koi-garden)
+[Original post](https://x.com/IamEmily2050/status/2120951069874532806) by @IamEmily2050 · added to VibeBench on 2026-11-12 · [View on evalcases.com](https://www.evalcases.com/cases/modular-koi-garden)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-hydrogen-cases/issues/new)._

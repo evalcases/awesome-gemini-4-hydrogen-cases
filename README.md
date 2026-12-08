@@ -1,10 +1,10 @@
 # Awesome Gemini 4 Hydrogen cases
 
-The best real-world Gemini 4 Hydrogen outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
+The best real-world Gemini 4 Hydrogen outputs people posted, picked by [VibeBench](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** Google  
 **Released:** 2026-11-12  
-**On EvalCases:** https://www.evalcases.com/models/gemini-4-hydrogen
+**On VibeBench:** https://www.evalcases.com/models/gemini-4-hydrogen
 
 ## Cases (18)
 
@@ -66,7 +66,7 @@ Gemini 4 Hydrogen side by side with other models. Each comparison also appears i
 
 ## What gets in
 
-Only good cases: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+Only good cases: ones VibeBench marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
 
 ## Credit and removal
 

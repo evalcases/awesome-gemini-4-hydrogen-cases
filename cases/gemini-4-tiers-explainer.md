@@ -1,6 +1,6 @@
 # Gemini 4 Model Tiers Explainer
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/gemini-4-tiers-explainer
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/gemini-4-tiers-explainer
 
 A short explainer video sorting out the Gemini 4 names: Argon and Carbon as Pro tier, Hydrogen as Flash tier.
 
@@ -15,11 +15,11 @@ A short explainer video sorting out the Gemini 4 names: Argon and Carbon as Pro 
 
 [![Gemini 4 Model Tiers Explainer](https://files.evalcases.com/cases/gemini-4-tiers-explainer/cover-d875336247a0.jpg)](https://www.evalcases.com/cases/gemini-4-tiers-explainer)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/gemini-4-tiers-explainer)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/gemini-4-tiers-explainer)
 
 **Note:** Via @HarshithLucky3 on X. Video created by Gemini 4 Hydrogen.
 
 ---
-[Original post](https://x.com/HarshithLucky3/status/2121612131615621212) by @HarshithLucky3 · added to EvalCases on 2026-11-14 · [View on evalcases.com](https://www.evalcases.com/cases/gemini-4-tiers-explainer)
+[Original post](https://x.com/HarshithLucky3/status/2121612131615621212) by @HarshithLucky3 · added to VibeBench on 2026-11-14 · [View on evalcases.com](https://www.evalcases.com/cases/gemini-4-tiers-explainer)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-hydrogen-cases/issues/new)._

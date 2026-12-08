@@ -1,6 +1,6 @@
 # Swarm-Built Canvas Mini-Apps
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/swarm-canvas-mini-apps
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/swarm-canvas-mini-apps
 
 One prompt in Antigravity CLI's /swarm mode spun up 16 parallel builder agents that shipped 16 zero-dependency canvas mini-apps running at 60fps.
 
@@ -16,11 +16,11 @@ One prompt in Antigravity CLI's /swarm mode spun up 16 parallel builder agents t
 
 [![Swarm-Built Canvas Mini-Apps](https://files.evalcases.com/cases/swarm-canvas-mini-apps/cover-b656f70cc9b3.jpg)](https://www.evalcases.com/cases/swarm-canvas-mini-apps)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/swarm-canvas-mini-apps)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/swarm-canvas-mini-apps)
 
 **Note:** Via @shengzheyao on X. Antigravity CLI /swarm: 16 builders on Gemini 4 Hydrogen, coordinator and QA agents on Gemini 4 Carbon.
 
 ---
-[Original post](https://x.com/shengzheyao/status/2120944141559550409) by @shengzheyao · added to EvalCases on 2026-11-12 · [View on evalcases.com](https://www.evalcases.com/cases/swarm-canvas-mini-apps)
+[Original post](https://x.com/shengzheyao/status/2120944141559550409) by @shengzheyao · added to VibeBench on 2026-11-12 · [View on evalcases.com](https://www.evalcases.com/cases/swarm-canvas-mini-apps)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-hydrogen-cases/issues/new)._

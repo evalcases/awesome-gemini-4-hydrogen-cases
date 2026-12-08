@@ -1,6 +1,6 @@
 # Recorder Practice Guide App
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/recorder-practice-guide-app
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/recorder-practice-guide-app
 
 A Canvas app that guides recorder (flute) practice, built without thinking mode and also able to work from a loaded score.
 
@@ -16,11 +16,11 @@ A Canvas app that guides recorder (flute) practice, built without thinking mode 
 
 [![Recorder Practice Guide App](https://files.evalcases.com/cases/recorder-practice-guide-app/cover-d0d34c84341f.jpg)](https://www.evalcases.com/cases/recorder-practice-guide-app)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/recorder-practice-guide-app)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/recorder-practice-guide-app)
 
 **Note:** Via @nin222 on X. Gemini app Canvas, fast mode (no thinking).
 
 ---
-[Original post](https://x.com/nin222/status/2121877676042682538) by @nin222 · added to EvalCases on 2026-11-15 · [View on evalcases.com](https://www.evalcases.com/cases/recorder-practice-guide-app)
+[Original post](https://x.com/nin222/status/2121877676042682538) by @nin222 · added to VibeBench on 2026-11-15 · [View on evalcases.com](https://www.evalcases.com/cases/recorder-practice-guide-app)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-hydrogen-cases/issues/new)._

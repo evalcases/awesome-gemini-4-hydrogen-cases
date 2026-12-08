@@ -1,6 +1,6 @@
 # Hydrogen Fusion Inside a Star
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/hydrogen-fusion-star-game
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/hydrogen-fusion-star-game
 
 A game set inside a young star where you push protons together through each step of the proton-proton chain until helium forms.
 
@@ -16,11 +16,11 @@ A game set inside a young star where you push protons together through each step
 
 [![Hydrogen Fusion Inside a Star](../assets/hydrogen-fusion-star-game.jpg)](https://www.evalcases.com/cases/hydrogen-fusion-star-game)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/hydrogen-fusion-star-game)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/hydrogen-fusion-star-game)
 
 **Note:** Via @SidraMiconi on X. One prompt, 78 seconds, about $0.19.
 
 ---
-[Original post](https://x.com/SidraMiconi/status/2120948703095820743) by @SidraMiconi · added to EvalCases on 2026-11-12 · [View on evalcases.com](https://www.evalcases.com/cases/hydrogen-fusion-star-game)
+[Original post](https://x.com/SidraMiconi/status/2120948703095820743) by @SidraMiconi · added to VibeBench on 2026-11-12 · [View on evalcases.com](https://www.evalcases.com/cases/hydrogen-fusion-star-game)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-hydrogen-cases/issues/new)._

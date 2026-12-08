@@ -1,6 +1,6 @@
 # 3D Ship: Sonnet 5.5 vs Hydrogen
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/3d-ship-sonnet-vs-hydrogen
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/3d-ship-sonnet-vs-hydrogen
 
 The same 3D ship prompt given to Sonnet 5.5 and Hydrogen at extra-high reasoning, producing very different ships.
 
@@ -29,6 +29,6 @@ The same 3D ship prompt given to Sonnet 5.5 and Hydrogen at extra-high reasoning
 > Sonnet 5.5 is still one of the most creative models for 3D coding.
 
 ---
-[Original post](https://x.com/marcthecreatorr/status/2121221667619852660) by @marcthecreatorr · added to EvalCases on 2026-11-13 · [View on evalcases.com](https://www.evalcases.com/cases/3d-ship-sonnet-vs-hydrogen)
+[Original post](https://x.com/marcthecreatorr/status/2121221667619852660) by @marcthecreatorr · added to VibeBench on 2026-11-13 · [View on evalcases.com](https://www.evalcases.com/cases/3d-ship-sonnet-vs-hydrogen)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-hydrogen-cases/issues/new)._
