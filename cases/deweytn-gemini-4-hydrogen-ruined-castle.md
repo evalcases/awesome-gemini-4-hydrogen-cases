@@ -14,9 +14,9 @@ The author, with no prior 3D or Blender experience, used only Gemini 4 Hydrogen 
 
 ## Output
 
-[![A Ruined Castle in Blender, Made with Gemini 4 Hydrogen — play on EvalCases](https://files.evalcases.com/cases/deweytn-gemini-4-hydrogen-ruined-castle/x-image-89cb69b33015.jpg)](https://www.evalcases.com/cases/deweytn-gemini-4-hydrogen-ruined-castle)
+[![A Ruined Castle in Blender, Made with Gemini 4 Hydrogen — watch on EvalCases](https://files.evalcases.com/cases/deweytn-gemini-4-hydrogen-ruined-castle/x-image-89cb69b33015.jpg)](https://www.evalcases.com/cases/deweytn-gemini-4-hydrogen-ruined-castle)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/deweytn-gemini-4-hydrogen-ruined-castle) · [Video file](https://files.evalcases.com/cases/deweytn-gemini-4-hydrogen-ruined-castle/x-video-c4d4b8f2a2bf.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/deweytn-gemini-4-hydrogen-ruined-castle)
 
 **Run metrics:** total 16200.0s
 
