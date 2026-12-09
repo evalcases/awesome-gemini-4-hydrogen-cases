@@ -13,9 +13,9 @@ A working website recreated from a single reference screenshot in a couple of pr
 
 ## Output
 
-[![Website Recreated from an Image](https://files.evalcases.com/cases/website-from-reference-image/cover-961b1b6ad234.jpg)](https://www.evalcases.com/cases/website-from-reference-image)
+[![Website Recreated from an Image — watch on EvalCases](https://files.evalcases.com/cases/website-from-reference-image/x-image-961b1b6ad234.jpg)](https://www.evalcases.com/cases/website-from-reference-image)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/website-from-reference-image)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/website-from-reference-image)
 
 **Note:** Via @thebuggeddev on X. No instructions beyond the reference image.
 
