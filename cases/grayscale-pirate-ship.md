@@ -14,9 +14,9 @@ A pirate ship scene in Three.js with grayscale styling.
 
 ## Output
 
-[![Grayscale Pirate Ship](https://files.evalcases.com/cases/grayscale-pirate-ship/cover-cd20b0b09126.jpg)](https://www.evalcases.com/cases/grayscale-pirate-ship)
+[![Grayscale Pirate Ship — watch on VibeBench](https://files.evalcases.com/cases/grayscale-pirate-ship/x-image-4303551532be.jpg)](https://www.evalcases.com/cases/grayscale-pirate-ship)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/grayscale-pirate-ship)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/grayscale-pirate-ship)
 
 **Note:** Via @parves075 on X. Antigravity.
 

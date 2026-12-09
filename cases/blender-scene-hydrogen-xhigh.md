@@ -14,9 +14,9 @@ A Blender scene modeled, reviewed frame by frame and rendered over two days enti
 
 ## Output
 
-[![Blender Scene Made Entirely by Hydrogen](https://files.evalcases.com/cases/blender-scene-hydrogen-xhigh/cover-848584d9fbeb.jpg)](https://www.evalcases.com/cases/blender-scene-hydrogen-xhigh)
+[![Blender Scene Made Entirely by Hydrogen — watch on VibeBench](https://files.evalcases.com/cases/blender-scene-hydrogen-xhigh/x-image-848584d9fbeb.jpg)](https://www.evalcases.com/cases/blender-scene-hydrogen-xhigh)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/blender-scene-hydrogen-xhigh)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/blender-scene-hydrogen-xhigh)
 
 **Note:** Via @SPAC89 on X. Gemini 4 Hydrogen xhigh on the $20 plan; over two days of rendering with a second Hydrogen agent improving the modeling each round.
 

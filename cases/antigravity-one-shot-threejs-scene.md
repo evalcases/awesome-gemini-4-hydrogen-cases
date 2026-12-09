@@ -14,9 +14,9 @@ A Three.js scene one-shotted in Antigravity.
 
 ## Output
 
-[![One-Shot Three.js Scene](https://files.evalcases.com/cases/antigravity-one-shot-threejs-scene/cover-158b8a4e6dd7.jpg)](https://www.evalcases.com/cases/antigravity-one-shot-threejs-scene)
+[![One-Shot Three.js Scene — watch on VibeBench](https://files.evalcases.com/cases/antigravity-one-shot-threejs-scene/x-image-158b8a4e6dd7.jpg)](https://www.evalcases.com/cases/antigravity-one-shot-threejs-scene)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/antigravity-one-shot-threejs-scene)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/antigravity-one-shot-threejs-scene)
 
 **Note:** Via @AI_Screening on X. Antigravity, one shot.
 

@@ -14,9 +14,9 @@ A game set inside a young star where you push protons together through each step
 
 ## Output
 
-[![Hydrogen Fusion Inside a Star](../assets/hydrogen-fusion-star-game.jpg)](https://www.evalcases.com/cases/hydrogen-fusion-star-game)
+[![Hydrogen Fusion Inside a Star — watch on VibeBench](../assets/hydrogen-fusion-star-game.jpg)](https://www.evalcases.com/cases/hydrogen-fusion-star-game)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/hydrogen-fusion-star-game)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/hydrogen-fusion-star-game)
 
 **Note:** Via @SidraMiconi on X. One prompt, 78 seconds, about $0.19.
 

@@ -13,9 +13,9 @@ Quantum orbitals from 1s to 4f merging into H2, with procedural ambient sound an
 
 ## Output
 
-[![Hydrogen Quantum Orbitals](https://files.evalcases.com/cases/hydrogen-quantum-orbitals/cover-d1f09a4647de.jpg)](https://www.evalcases.com/cases/hydrogen-quantum-orbitals)
+[![Hydrogen Quantum Orbitals — watch on VibeBench](https://files.evalcases.com/cases/hydrogen-quantum-orbitals/x-image-d1f09a4647de.jpg)](https://www.evalcases.com/cases/hydrogen-quantum-orbitals)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/hydrogen-quantum-orbitals)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/hydrogen-quantum-orbitals)
 
 **Note:** Via @Moleh1ll on X.
 

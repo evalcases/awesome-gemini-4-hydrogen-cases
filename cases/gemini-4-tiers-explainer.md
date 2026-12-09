@@ -13,9 +13,9 @@ A short explainer video sorting out the Gemini 4 names: Argon and Carbon as Pro 
 
 ## Output
 
-[![Gemini 4 Model Tiers Explainer](https://files.evalcases.com/cases/gemini-4-tiers-explainer/cover-d875336247a0.jpg)](https://www.evalcases.com/cases/gemini-4-tiers-explainer)
+[![Gemini 4 Model Tiers Explainer — watch on VibeBench](https://files.evalcases.com/cases/gemini-4-tiers-explainer/x-image-b11570ed6345.jpg)](https://www.evalcases.com/cases/gemini-4-tiers-explainer)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/gemini-4-tiers-explainer)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/gemini-4-tiers-explainer)
 
 **Note:** Via @HarshithLucky3 on X. Video created by Gemini 4 Hydrogen.
 
