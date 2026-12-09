@@ -1,12 +1,12 @@
 # Cathedral of Ice Comparison
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/cathedral-of-ice-comparison
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/cathedral-of-ice-comparison
 
 Four models build the same ice cathedral scene, compared on look, cost and time.
 
 | | |
 |---|---|
-| Models | [Gemini 4 Hydrogen](../README.md) vs [Gemini 4 Carbon](https://github.com/evalcases/awesome-gemini-4-carbon-cases) vs [GPT-6.1 Sol](https://github.com/evalcases/awesome-gpt-6-1-sol-cases) |
+| Models | [Gemini 4 Hydrogen](../README.md) vs [Gemini 4 Carbon](https://github.com/evalcases/awesome-gemini-4-carbon-cases) vs [GPT-6.1 Sol](https://www.evalcases.com/models/gpt-6-1-sol) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@EnvolDev](https://x.com/EnvolDev) |
 | Original post | 16k views · 148 likes · 9 reposts · 13 replies (as of 2026-12-07) |
@@ -34,6 +34,6 @@ Four models build the same ice cathedral scene, compared on look, cost and time.
 > Which one would you pick? 👀
 
 ---
-[Original post](https://x.com/EnvolDev/status/2122105333887934810) by @EnvolDev · added to VibeBench on 2026-11-15 · [View on evalcases.com](https://www.evalcases.com/cases/cathedral-of-ice-comparison)
+[Original post](https://x.com/EnvolDev/status/2122105333887934810) by @EnvolDev · added to EvalCases on 2026-11-15 · [View on evalcases.com](https://www.evalcases.com/cases/cathedral-of-ice-comparison)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-hydrogen-cases/issues/new)._

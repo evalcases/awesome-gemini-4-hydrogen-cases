@@ -1,6 +1,6 @@
 # Pelican Riding a Bicycle in 3D
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/pelican-bicycle-3d-xhigh
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/pelican-bicycle-3d-xhigh
 
 A 3D animated scene of a pelican riding a bicycle.
 
@@ -13,13 +13,13 @@ A 3D animated scene of a pelican riding a bicycle.
 
 ## Output
 
-[![Pelican Riding a Bicycle in 3D — watch on VibeBench](https://files.evalcases.com/cases/pelican-bicycle-3d-xhigh/x-image-dfdb8aa2207e.jpg)](https://www.evalcases.com/cases/pelican-bicycle-3d-xhigh)
+[![Pelican Riding a Bicycle in 3D — watch on EvalCases](https://files.evalcases.com/cases/pelican-bicycle-3d-xhigh/x-image-dfdb8aa2207e.jpg)](https://www.evalcases.com/cases/pelican-bicycle-3d-xhigh)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/pelican-bicycle-3d-xhigh)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/pelican-bicycle-3d-xhigh)
 
 **Note:** Via @nehstrr3 on X. Gemini 4 Hydrogen Xhigh.
 
 ---
-[Original post](https://x.com/nehstrr3/status/2120953932692537722) by @nehstrr3 · added to VibeBench on 2026-11-12 · [View on evalcases.com](https://www.evalcases.com/cases/pelican-bicycle-3d-xhigh)
+[Original post](https://x.com/nehstrr3/status/2120953932692537722) by @nehstrr3 · added to EvalCases on 2026-11-12 · [View on evalcases.com](https://www.evalcases.com/cases/pelican-bicycle-3d-xhigh)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-hydrogen-cases/issues/new)._

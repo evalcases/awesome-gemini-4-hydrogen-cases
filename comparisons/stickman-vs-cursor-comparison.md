@@ -1,6 +1,6 @@
 # Stickman vs Cursor Animation
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/stickman-vs-cursor-comparison
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/stickman-vs-cursor-comparison
 
 A stickman-versus-cursor animation, comparing Hydrogen with Fable 5.2.
 
@@ -26,6 +26,6 @@ A stickman-versus-cursor animation, comparing Hydrogen with Fable 5.2.
 > Prompt in the first comment
 
 ---
-[Original post](https://x.com/DanielZambrini/status/2121289822677483740) by @DanielZambrini · added to VibeBench on 2026-11-13 · [View on evalcases.com](https://www.evalcases.com/cases/stickman-vs-cursor-comparison)
+[Original post](https://x.com/DanielZambrini/status/2121289822677483740) by @DanielZambrini · added to EvalCases on 2026-11-13 · [View on evalcases.com](https://www.evalcases.com/cases/stickman-vs-cursor-comparison)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-hydrogen-cases/issues/new)._

@@ -1,6 +1,6 @@
 # Hydrogen vs 3.8 Flash Scene
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/hydrogen-vs-flash-speed-scene
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/hydrogen-vs-flash-speed-scene
 
 The same scene built by Hydrogen in 56 seconds versus over six minutes with Gemini 3.8 Flash.
 
@@ -26,6 +26,6 @@ The same scene built by Hydrogen in 56 seconds versus over six minutes with Gemi
 > Thank you, Google, for this beautiful model!
 
 ---
-[Original post](https://x.com/Bhavani_00007/status/2120959112934834412) by @Bhavani_00007 · added to VibeBench on 2026-11-12 · [View on evalcases.com](https://www.evalcases.com/cases/hydrogen-vs-flash-speed-scene)
+[Original post](https://x.com/Bhavani_00007/status/2120959112934834412) by @Bhavani_00007 · added to EvalCases on 2026-11-12 · [View on evalcases.com](https://www.evalcases.com/cases/hydrogen-vs-flash-speed-scene)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-hydrogen-cases/issues/new)._

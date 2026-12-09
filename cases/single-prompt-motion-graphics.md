@@ -1,6 +1,6 @@
 # Single-Prompt Motion Graphics
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/single-prompt-motion-graphics
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/single-prompt-motion-graphics
 
 A motion-graphics piece made from a single prompt.
 
@@ -14,13 +14,13 @@ A motion-graphics piece made from a single prompt.
 
 ## Output
 
-[![Single-Prompt Motion Graphics — watch on VibeBench](https://files.evalcases.com/cases/single-prompt-motion-graphics/x-image-0fc2eae8341a.jpg)](https://www.evalcases.com/cases/single-prompt-motion-graphics)
+[![Single-Prompt Motion Graphics — watch on EvalCases](https://files.evalcases.com/cases/single-prompt-motion-graphics/x-image-0fc2eae8341a.jpg)](https://www.evalcases.com/cases/single-prompt-motion-graphics)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/single-prompt-motion-graphics)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/single-prompt-motion-graphics)
 
 **Note:** Via @Avenoxai on X.
 
 ---
-[Original post](https://x.com/Avenoxai/status/2120940274847453609) by @Avenoxai · added to VibeBench on 2026-11-12 · [View on evalcases.com](https://www.evalcases.com/cases/single-prompt-motion-graphics)
+[Original post](https://x.com/Avenoxai/status/2120940274847453609) by @Avenoxai · added to EvalCases on 2026-11-12 · [View on evalcases.com](https://www.evalcases.com/cases/single-prompt-motion-graphics)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-hydrogen-cases/issues/new)._
