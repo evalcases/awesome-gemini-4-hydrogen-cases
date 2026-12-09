@@ -14,9 +14,9 @@ A cinematic Three.js mech that assembles piece by piece, powers up its reactor a
 
 ## Output
 
-[![Sci-Fi Mech Assembly and Launch](https://files.evalcases.com/cases/sci-fi-mech-assembly-launch-threejs/cover-a3e731e52633.jpg)](https://www.evalcases.com/cases/sci-fi-mech-assembly-launch-threejs)
+[![Sci-Fi Mech Assembly and Launch — watch on EvalCases](https://files.evalcases.com/cases/sci-fi-mech-assembly-launch-threejs/x-image-a3e731e52633.jpg)](https://www.evalcases.com/cases/sci-fi-mech-assembly-launch-threejs)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/sci-fi-mech-assembly-launch-threejs)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/sci-fi-mech-assembly-launch-threejs)
 
 **Note:** Via @alohaproxy on X. Generated in under 5 minutes via AiHubMix; prompt in the author's replies on X.
 

@@ -20,9 +20,9 @@ Three.jsを使って3Dシーンを作成：ペリカンが自転車に乗って�
 
 ## Output
 
-[![Pelican Coastal Bicycle Ride](https://files.evalcases.com/cases/pelican-coastal-bicycle-ride/cover-f90f56ce994c.jpg)](https://www.evalcases.com/cases/pelican-coastal-bicycle-ride)
+[![Pelican Coastal Bicycle Ride — watch on EvalCases](https://files.evalcases.com/cases/pelican-coastal-bicycle-ride/x-image-c43785be216b.jpg)](https://www.evalcases.com/cases/pelican-coastal-bicycle-ride)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/pelican-coastal-bicycle-ride)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/pelican-coastal-bicycle-ride)
 
 **Note:** Via @Aki_LIG on X.
 

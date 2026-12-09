@@ -14,9 +14,9 @@ A 3D scene with a custom GLSL sky, water reflections, 28k stars, a procedural gn
 
 ## Output
 
-[![Procedural Sky and Water Scene](https://files.evalcases.com/cases/procedural-glsl-sky-water-scene/cover-0a62be25ae44.jpg)](https://www.evalcases.com/cases/procedural-glsl-sky-water-scene)
+[![Procedural Sky and Water Scene — watch on EvalCases](https://files.evalcases.com/cases/procedural-glsl-sky-water-scene/x-image-0a62be25ae44.jpg)](https://www.evalcases.com/cases/procedural-glsl-sky-water-scene)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/procedural-glsl-sky-water-scene)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/procedural-glsl-sky-water-scene)
 
 **Note:** Via @HarshithLucky3 on X. Gemini 4 Hydrogen in the Gemini app; image to 3D.
 
