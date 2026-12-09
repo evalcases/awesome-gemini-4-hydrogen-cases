@@ -13,9 +13,13 @@ A dry school lesson turned into an animated educational video.
 
 ## Output
 
-[![Lesson Turned into a Learning Video](https://files.evalcases.com/cases/lesson-to-learning-video/cover-3fbc11842915.jpg)](https://www.evalcases.com/cases/lesson-to-learning-video)
+[![Lesson Turned into a Learning Video — watch on VibeBench](https://files.evalcases.com/cases/lesson-to-learning-video/x-image-3fbc11842915.jpg)](https://www.evalcases.com/cases/lesson-to-learning-video)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/lesson-to-learning-video)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/lesson-to-learning-video)
+
+[![Lesson Turned into a Learning Video — watch on VibeBench](https://files.evalcases.com/cases/lesson-to-learning-video/x-image-00d7270ce941.jpg)](https://www.evalcases.com/cases/lesson-to-learning-video)
+
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/lesson-to-learning-video)
 
 **Note:** Via @smalkalbani on X. Prompt shared in the author's replies on X.
 

@@ -14,9 +14,9 @@ An interactive 3D model of the ATP synthase motor based on cryo-EM coordinates, 
 
 ## Output
 
-[![Mitochondrial ATP Synthase Motor](https://files.evalcases.com/cases/mitochondrial-atp-synthase-motor/cover-1d0d387e5eb3.jpg)](https://www.evalcases.com/cases/mitochondrial-atp-synthase-motor)
+[![Mitochondrial ATP Synthase Motor — watch on VibeBench](https://files.evalcases.com/cases/mitochondrial-atp-synthase-motor/x-image-1d0d387e5eb3.jpg)](https://www.evalcases.com/cases/mitochondrial-atp-synthase-motor)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/mitochondrial-atp-synthase-motor)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/mitochondrial-atp-synthase-motor)
 
 **Note:** Via @SidraMiconi on X. Thinking level high; one call from one prompt, 201 seconds, about $0.36, one small camera fix afterwards.
 

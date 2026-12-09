@@ -14,9 +14,9 @@ A Three.js city you can fly through, with procedural towers, rain and flying tra
 
 ## Output
 
-[![Futuristic City Flythrough](https://files.evalcases.com/cases/futuristic-city-flythrough-threejs/cover-e78d437f6d73.jpg)](https://www.evalcases.com/cases/futuristic-city-flythrough-threejs)
+[![Futuristic City Flythrough — watch on VibeBench](https://files.evalcases.com/cases/futuristic-city-flythrough-threejs/x-image-e78d437f6d73.jpg)](https://www.evalcases.com/cases/futuristic-city-flythrough-threejs)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/futuristic-city-flythrough-threejs)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/futuristic-city-flythrough-threejs)
 
 **Note:** Via @kimmonismus on X. Gemini 4 Hydrogen High in Antigravity; one follow-up prompt.
 

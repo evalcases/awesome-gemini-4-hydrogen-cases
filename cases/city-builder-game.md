@@ -13,9 +13,9 @@ A Cities: Skylines-style city builder game built in under 30 minutes.
 
 ## Output
 
-[![City Builder Game](https://files.evalcases.com/cases/city-builder-game/cover-34aeeb54a6af.jpg)](https://www.evalcases.com/cases/city-builder-game)
+[![City Builder Game — watch on VibeBench](https://files.evalcases.com/cases/city-builder-game/x-image-34aeeb54a6af.jpg)](https://www.evalcases.com/cases/city-builder-game)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/city-builder-game)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/city-builder-game)
 
 **Note:** Via @yohakujpn on X. Built in less than 30 minutes.
 

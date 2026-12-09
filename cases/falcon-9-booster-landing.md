@@ -14,9 +14,9 @@ A full Falcon 9 booster landing simulation in a single Three.js HTML file.
 
 ## Output
 
-[![Falcon 9 Booster Landing](https://files.evalcases.com/cases/falcon-9-booster-landing/cover-dc839d59cd33.jpg)](https://www.evalcases.com/cases/falcon-9-booster-landing)
+[![Falcon 9 Booster Landing — watch on VibeBench](https://files.evalcases.com/cases/falcon-9-booster-landing/x-image-dda211b75509.jpg)](https://www.evalcases.com/cases/falcon-9-booster-landing)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/falcon-9-booster-landing)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/falcon-9-booster-landing)
 
 **Note:** Via @tinkerlog on X. One prompt, zero fixes.
 

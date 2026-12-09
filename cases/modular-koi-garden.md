@@ -14,9 +14,9 @@ A koi garden scene built module by module across 20 prompts inside the Gemini ap
 
 ## Output
 
-[![Modular Koi Garden](https://files.evalcases.com/cases/modular-koi-garden/cover-2079a4886b67.jpg)](https://www.evalcases.com/cases/modular-koi-garden)
+[![Modular Koi Garden — watch on VibeBench](https://files.evalcases.com/cases/modular-koi-garden/x-image-2079a4886b67.jpg)](https://www.evalcases.com/cases/modular-koi-garden)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/modular-koi-garden)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/modular-koi-garden)
 
 **Note:** Via @IamEmily2050 on X. 20 modules, one prompt each (90-270 s per prompt), in the Gemini app.
 

@@ -13,9 +13,9 @@ An interactive 3D encyclopedia of a human cell in pure WebGL2 with no external l
 
 ## Output
 
-[![Human Cell 3D Encyclopedia](https://files.evalcases.com/cases/human-cell-3d-encyclopedia/cover-6a06a050f91c.jpg)](https://www.evalcases.com/cases/human-cell-3d-encyclopedia)
+[![Human Cell 3D Encyclopedia — watch on VibeBench](https://files.evalcases.com/cases/human-cell-3d-encyclopedia/x-image-6a06a050f91c.jpg)](https://www.evalcases.com/cases/human-cell-3d-encyclopedia)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/human-cell-3d-encyclopedia)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/human-cell-3d-encyclopedia)
 
 **Note:** Via @soumyadesign on X. Antigravity.
 

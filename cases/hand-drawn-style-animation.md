@@ -13,9 +13,9 @@ A hand-drawn style animated short made in code.
 
 ## Output
 
-[![Hand-Drawn Style Animation](../assets/hand-drawn-style-animation.jpg)](https://www.evalcases.com/cases/hand-drawn-style-animation)
+[![Hand-Drawn Style Animation — watch on VibeBench](../assets/hand-drawn-style-animation.jpg)](https://www.evalcases.com/cases/hand-drawn-style-animation)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/hand-drawn-style-animation)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/hand-drawn-style-animation)
 
 **Note:** Via @hakmgpt on X. Made on Arena under the model name gemini-4-hydrogen.
 
