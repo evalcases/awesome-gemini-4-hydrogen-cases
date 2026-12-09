@@ -14,9 +14,9 @@ A coded animation of a robin flying.
 
 ## Output
 
-[![Robin in Flight Animation](https://files.evalcases.com/cases/robin-flight-animation/cover-2cfd31ca974a.jpg)](https://www.evalcases.com/cases/robin-flight-animation)
+[![Robin in Flight Animation — watch on VibeBench](https://files.evalcases.com/cases/robin-flight-animation/x-image-2cfd31ca974a.jpg)](https://www.evalcases.com/cases/robin-flight-animation)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/robin-flight-animation)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/robin-flight-animation)
 
 **Note:** Via @LuminaBench on X. One shot in 1h 47m on xhigh, about 32% of a Pro plan's 5-hour limit.
 

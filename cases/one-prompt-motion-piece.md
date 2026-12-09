@@ -14,9 +14,9 @@ An animated piece generated from one prompt.
 
 ## Output
 
-[![One-Prompt Motion Piece](https://files.evalcases.com/cases/one-prompt-motion-piece/cover-aba21df1cc20.jpg)](https://www.evalcases.com/cases/one-prompt-motion-piece)
+[![One-Prompt Motion Piece — watch on VibeBench](https://files.evalcases.com/cases/one-prompt-motion-piece/x-image-aba21df1cc20.jpg)](https://www.evalcases.com/cases/one-prompt-motion-piece)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/one-prompt-motion-piece)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/one-prompt-motion-piece)
 
 **Note:** Via @CodeByPoonam on X. One prompt.
 

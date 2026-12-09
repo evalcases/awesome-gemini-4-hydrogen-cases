@@ -14,9 +14,9 @@ A motion-graphics piece made from a single prompt.
 
 ## Output
 
-[![Single-Prompt Motion Graphics](https://files.evalcases.com/cases/single-prompt-motion-graphics/cover-0fc2eae8341a.jpg)](https://www.evalcases.com/cases/single-prompt-motion-graphics)
+[![Single-Prompt Motion Graphics — watch on VibeBench](https://files.evalcases.com/cases/single-prompt-motion-graphics/x-image-0fc2eae8341a.jpg)](https://www.evalcases.com/cases/single-prompt-motion-graphics)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/single-prompt-motion-graphics)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/single-prompt-motion-graphics)
 
 **Note:** Via @Avenoxai on X.
 

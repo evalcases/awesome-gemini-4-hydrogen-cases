@@ -14,9 +14,9 @@ A Three.js New York City flight simulator built in 28 minutes for about $3.20.
 
 ## Output
 
-[![New York City Flight Simulator](https://files.evalcases.com/cases/nyc-flight-simulator/cover-4cad135135e0.jpg)](https://www.evalcases.com/cases/nyc-flight-simulator)
+[![New York City Flight Simulator — watch on VibeBench](https://files.evalcases.com/cases/nyc-flight-simulator/x-image-4cad135135e0.jpg)](https://www.evalcases.com/cases/nyc-flight-simulator)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/nyc-flight-simulator)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/nyc-flight-simulator)
 
 **Note:** Via @yharuto0917 on X. Gemini 4 Hydrogen xhigh; 28 minutes, about $3.20.
 

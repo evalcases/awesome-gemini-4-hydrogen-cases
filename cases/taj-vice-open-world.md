@@ -13,9 +13,9 @@ A GTA-inspired open-world game set in a fictional Agra, built as one HTML file o
 
 ## Output
 
-[![Taj Vice Open World](https://files.evalcases.com/cases/taj-vice-open-world/cover-50008d63d16b.jpg)](https://www.evalcases.com/cases/taj-vice-open-world)
+[![Taj Vice Open World — watch on VibeBench](https://files.evalcases.com/cases/taj-vice-open-world/x-image-50008d63d16b.jpg)](https://www.evalcases.com/cases/taj-vice-open-world)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/taj-vice-open-world)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/taj-vice-open-world)
 
 **Note:** Via @SahilPanhotra on X. Built in under 12 hours; still has bugs.
 

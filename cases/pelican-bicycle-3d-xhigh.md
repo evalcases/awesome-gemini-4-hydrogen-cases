@@ -13,9 +13,9 @@ A 3D animated scene of a pelican riding a bicycle.
 
 ## Output
 
-[![Pelican Riding a Bicycle in 3D](https://files.evalcases.com/cases/pelican-bicycle-3d-xhigh/cover-52223d211f11.jpg)](https://www.evalcases.com/cases/pelican-bicycle-3d-xhigh)
+[![Pelican Riding a Bicycle in 3D — watch on VibeBench](https://files.evalcases.com/cases/pelican-bicycle-3d-xhigh/x-image-dfdb8aa2207e.jpg)](https://www.evalcases.com/cases/pelican-bicycle-3d-xhigh)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/pelican-bicycle-3d-xhigh)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/pelican-bicycle-3d-xhigh)
 
 **Note:** Via @nehstrr3 on X. Gemini 4 Hydrogen Xhigh.
 

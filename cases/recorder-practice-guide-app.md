@@ -14,9 +14,9 @@ A Canvas app that guides recorder (flute) practice, built without thinking mode 
 
 ## Output
 
-[![Recorder Practice Guide App](https://files.evalcases.com/cases/recorder-practice-guide-app/cover-d0d34c84341f.jpg)](https://www.evalcases.com/cases/recorder-practice-guide-app)
+[![Recorder Practice Guide App — watch on VibeBench](https://files.evalcases.com/cases/recorder-practice-guide-app/x-image-1acef1a5815c.jpg)](https://www.evalcases.com/cases/recorder-practice-guide-app)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/recorder-practice-guide-app)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/recorder-practice-guide-app)
 
 **Note:** Via @nin222 on X. Gemini app Canvas, fast mode (no thinking).
 

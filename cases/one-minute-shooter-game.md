@@ -14,9 +14,9 @@ A playable shooter game in a single HTML file with no frameworks, generated in u
 
 ## Output
 
-[![One-Minute Shooter Game](https://files.evalcases.com/cases/one-minute-shooter-game/cover-fcaa05cc4504.jpg)](https://www.evalcases.com/cases/one-minute-shooter-game)
+[![One-Minute Shooter Game — watch on VibeBench](https://files.evalcases.com/cases/one-minute-shooter-game/x-image-ba3b5ad3a7bf.jpg)](https://www.evalcases.com/cases/one-minute-shooter-game)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/one-minute-shooter-game)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/one-minute-shooter-game)
 
 **Note:** Via @SahilPanhotra on X. Under a minute, one prompt.
 

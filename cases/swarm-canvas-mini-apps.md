@@ -14,9 +14,9 @@ One prompt in Antigravity CLI's /swarm mode spun up 16 parallel builder agents t
 
 ## Output
 
-[![Swarm-Built Canvas Mini-Apps](https://files.evalcases.com/cases/swarm-canvas-mini-apps/cover-b656f70cc9b3.jpg)](https://www.evalcases.com/cases/swarm-canvas-mini-apps)
+[![Swarm-Built Canvas Mini-Apps — watch on VibeBench](https://files.evalcases.com/cases/swarm-canvas-mini-apps/x-image-ba2dda2fef9b.jpg)](https://www.evalcases.com/cases/swarm-canvas-mini-apps)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/swarm-canvas-mini-apps)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/swarm-canvas-mini-apps)
 
 **Note:** Via @shengzheyao on X. Antigravity CLI /swarm: 16 builders on Gemini 4 Hydrogen, coordinator and QA agents on Gemini 4 Carbon.
 

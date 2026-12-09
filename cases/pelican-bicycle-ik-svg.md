@@ -14,9 +14,9 @@ A single-page pelican-on-a-bicycle with real two-link IK legs, three sky themes,
 
 ## Output
 
-[![Pelican Bicycle with Two-Link IK](https://files.evalcases.com/cases/pelican-bicycle-ik-svg/cover-39b921c2c3fb.jpg)](https://www.evalcases.com/cases/pelican-bicycle-ik-svg)
+[![Pelican Bicycle with Two-Link IK — watch on VibeBench](https://files.evalcases.com/cases/pelican-bicycle-ik-svg/x-image-39b921c2c3fb.jpg)](https://www.evalcases.com/cases/pelican-bicycle-ik-svg)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/pelican-bicycle-ik-svg)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/pelican-bicycle-ik-svg)
 
 **Note:** Via @Delroy715 on X. thinkingLevel MAX; one shot, zero edits, 32,099 output tokens (1,760 lines).
 

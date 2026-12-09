@@ -13,9 +13,9 @@ A 3D paper-theatre lesson on the balcony scene of Romeo and Juliet for GCSE Engl
 
 ## Output
 
-[![Romeo and Juliet Paper Theatre](https://files.evalcases.com/cases/romeo-juliet-paper-theatre/cover-be7e215d560c.jpg)](https://www.evalcases.com/cases/romeo-juliet-paper-theatre)
+[![Romeo and Juliet Paper Theatre — watch on VibeBench](https://files.evalcases.com/cases/romeo-juliet-paper-theatre/x-image-be7e215d560c.jpg)](https://www.evalcases.com/cases/romeo-juliet-paper-theatre)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/romeo-juliet-paper-theatre)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/romeo-juliet-paper-theatre)
 
 **Note:** Via @techartist_ on X.
 
