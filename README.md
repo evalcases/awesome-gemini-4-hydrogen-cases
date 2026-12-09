@@ -8,7 +8,7 @@ The best real-world Gemini 4 Hydrogen outputs people posted, picked by [VibeBenc
 **Released:** 2026-11-12  
 **On VibeBench:** https://www.evalcases.com/models/gemini-4-hydrogen
 
-## Cases (18)
+## Cases (35)
 
 <table>
 <tr>
@@ -38,10 +38,35 @@ The best real-world Gemini 4 Hydrogen outputs people posted, picked by [VibeBenc
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/robin-flight-animation"><img src="assets/thumbs/robin-flight-animation.jpg" width="200" alt="Robin in Flight Animation"></a><br><a href="cases/robin-flight-animation.md">Robin in Flight Animation</a> · 👍 138</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/65-module-animated-scene"><img src="assets/thumbs/65-module-animated-scene.jpg" width="200" alt="65-Module Animated Scene"></a><br><a href="cases/65-module-animated-scene.md">65-Module Animated Scene</a> · 👍 112</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/grayscale-pirate-ship"><img src="assets/thumbs/grayscale-pirate-ship.jpg" width="200" alt="Grayscale Pirate Ship"></a><br><a href="cases/grayscale-pirate-ship.md">Grayscale Pirate Ship</a> · 👍 90</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-coastal-bicycle-ride"><img src="assets/thumbs/pelican-coastal-bicycle-ride.jpg" width="200" alt="Pelican Coastal Bicycle Ride"></a><br><a href="cases/pelican-coastal-bicycle-ride.md">Pelican Coastal Bicycle Ride</a> · 👍 89</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/taj-vice-open-world"><img src="assets/thumbs/taj-vice-open-world.jpg" width="200" alt="Taj Vice Open World"></a><br><a href="cases/taj-vice-open-world.md">Taj Vice Open World</a> · 👍 68</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/underwater-city-explorer"><img src="assets/thumbs/underwater-city-explorer.jpg" width="200" alt="Explorable Underwater City"></a><br><a href="cases/underwater-city-explorer.md">Explorable Underwater City</a> · 👍 68</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/antigravity-one-shot-threejs-scene"><img src="assets/thumbs/antigravity-one-shot-threejs-scene.jpg" width="200" alt="One-Shot Three.js Scene"></a><br><a href="cases/antigravity-one-shot-threejs-scene.md">One-Shot Three.js Scene</a> · 👍 66</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sci-fi-mech-assembly-launch-threejs"><img src="assets/thumbs/sci-fi-mech-assembly-launch-threejs.jpg" width="200" alt="Sci-Fi Mech Assembly and Launch"></a><br><a href="cases/sci-fi-mech-assembly-launch-threejs.md">Sci-Fi Mech Assembly and Launch</a> · 👍 62</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/website-from-reference-image"><img src="assets/thumbs/website-from-reference-image.jpg" width="200" alt="Website Recreated from an Image"></a><br><a href="cases/website-from-reference-image.md">Website Recreated from an Image</a> · 👍 58</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/romeo-juliet-paper-theatre"><img src="assets/thumbs/romeo-juliet-paper-theatre.jpg" width="200" alt="Romeo and Juliet Paper Theatre"></a><br><a href="cases/romeo-juliet-paper-theatre.md">Romeo and Juliet Paper Theatre</a> · 👍 57</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/city-builder-game"><img src="assets/thumbs/city-builder-game.jpg" width="200" alt="City Builder Game"></a><br><a href="cases/city-builder-game.md">City Builder Game</a> · 👍 56</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/human-cell-3d-encyclopedia"><img src="assets/thumbs/human-cell-3d-encyclopedia.jpg" width="200" alt="Human Cell 3D Encyclopedia"></a><br><a href="cases/human-cell-3d-encyclopedia.md">Human Cell 3D Encyclopedia</a> · 👍 55</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/one-prompt-motion-piece"><img src="assets/thumbs/one-prompt-motion-piece.jpg" width="200" alt="One-Prompt Motion Piece"></a><br><a href="cases/one-prompt-motion-piece.md">One-Prompt Motion Piece</a> · 👍 54</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/threejs-scene-no-agents"><img src="assets/thumbs/threejs-scene-no-agents.jpg" width="200" alt="Three.js Scene Without Agents"></a><br><a href="cases/threejs-scene-no-agents.md">Three.js Scene Without Agents</a> · 👍 51</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/one-minute-shooter-game"><img src="assets/thumbs/one-minute-shooter-game.jpg" width="200" alt="One-Minute Shooter Game"></a><br><a href="cases/one-minute-shooter-game.md">One-Minute Shooter Game</a> · 👍 49</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/hydrogen-quantum-orbitals"><img src="assets/thumbs/hydrogen-quantum-orbitals.jpg" width="200" alt="Hydrogen Quantum Orbitals"></a><br><a href="cases/hydrogen-quantum-orbitals.md">Hydrogen Quantum Orbitals</a> · 👍 21</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nyc-flight-simulator"><img src="assets/thumbs/nyc-flight-simulator.jpg" width="200" alt="New York City Flight Simulator"></a><br><a href="cases/nyc-flight-simulator.md">New York City Flight Simulator</a> · 👍 21</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/falcon-9-booster-landing"><img src="assets/thumbs/falcon-9-booster-landing.jpg" width="200" alt="Falcon 9 Booster Landing"></a><br><a href="cases/falcon-9-booster-landing.md">Falcon 9 Booster Landing</a> · 👍 20</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-bicycle-ik-svg"><img src="assets/thumbs/pelican-bicycle-ik-svg.jpg" width="200" alt="Pelican Bicycle with Two-Link IK"></a><br><a href="cases/pelican-bicycle-ik-svg.md">Pelican Bicycle with Two-Link IK</a> · 👍 19</td>
 </tr>
 </table>
 
-## Comparisons (12)
+## Comparisons (26)
 
 Gemini 4 Hydrogen side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -63,6 +88,28 @@ Gemini 4 Hydrogen side by side with other models. Each comparison also appears i
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-3d-chrome-dino"><img src="assets/thumbs/astra-3d-chrome-dino.jpg" width="200" alt="3D Chrome Dino"></a><br><a href="comparisons/astra-3d-chrome-dino.md">3D Chrome Dino</a> · 👍 114</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chrome-dino-ragdoll-nightmare"><img src="assets/thumbs/chrome-dino-ragdoll-nightmare.jpg" width="200" alt="3D Chrome Dino with Ragdoll Crashes"></a><br><a href="comparisons/chrome-dino-ragdoll-nightmare.md">3D Chrome Dino with Ragdoll Crashes</a> · 👍 114</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/hydrogen-vs-flash-speed-scene"><img src="assets/thumbs/hydrogen-vs-flash-speed-scene.jpg" width="200" alt="Hydrogen vs 3.8 Flash Scene"></a><br><a href="comparisons/hydrogen-vs-flash-speed-scene.md">Hydrogen vs 3.8 Flash Scene</a> · 👍 107</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/threejs-island-sol-comparison"><img src="assets/thumbs/threejs-island-sol-comparison.jpg" width="200" alt="Three.js 3D Island Comparison"></a><br><a href="comparisons/threejs-island-sol-comparison.md">Three.js 3D Island Comparison</a> · 👍 98</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/octopus-reef-ledge-comparison"><img src="assets/thumbs/octopus-reef-ledge-comparison.jpg" width="200" alt="Octopus Gripping a Reef Ledge"></a><br><a href="comparisons/octopus-reef-ledge-comparison.md">Octopus Gripping a Reef Ledge</a> · 👍 95</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/single-cylinder-engine-comparison"><img src="assets/thumbs/single-cylinder-engine-comparison.jpg" width="200" alt="Single-Cylinder Engine Cross-Section"></a><br><a href="comparisons/single-cylinder-engine-comparison.md">Single-Cylinder Engine Cross-Section</a> · 👍 91</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-vs-hydrogen-animation"><img src="assets/thumbs/astra-vs-hydrogen-animation.jpg" width="200" alt="Astra vs Hydrogen Animation"></a><br><a href="comparisons/astra-vs-hydrogen-animation.md">Astra vs Hydrogen Animation</a> · 👍 87</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/web-swinging-manhattan-comparison"><img src="assets/thumbs/web-swinging-manhattan-comparison.jpg" width="200" alt="Web-Swinging Through Manhattan"></a><br><a href="comparisons/web-swinging-manhattan-comparison.md">Web-Swinging Through Manhattan</a> · 👍 84</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chrome-dino-3d-crash-effects"><img src="assets/thumbs/chrome-dino-3d-crash-effects.jpg" width="200" alt="Chrome Dino with 3D Crash Effects"></a><br><a href="comparisons/chrome-dino-3d-crash-effects.md">Chrome Dino with 3D Crash Effects</a> · 👍 79</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/desert-horse-gallop-comparison"><img src="assets/thumbs/desert-horse-gallop-comparison.jpg" width="200" alt="Desert Horse Gallop Comparison"></a><br><a href="comparisons/desert-horse-gallop-comparison.md">Desert Horse Gallop Comparison</a> · 👍 77</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/neural-walker-evolution-comparison"><img src="assets/thumbs/neural-walker-evolution-comparison.jpg" width="200" alt="Neural Network Walkers Learning to Walk"></a><br><a href="comparisons/neural-walker-evolution-comparison.md">Neural Network Walkers Learning to Walk</a> · 👍 68</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chrome-dino-speedrun-comparison"><img src="assets/thumbs/chrome-dino-speedrun-comparison.jpg" width="200" alt="Chrome Dino Game Build Race"></a><br><a href="comparisons/chrome-dino-speedrun-comparison.md">Chrome Dino Game Build Race</a> · 👍 64</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lion-juggling-seasons-svg-comparison"><img src="assets/thumbs/lion-juggling-seasons-svg-comparison.jpg" width="200" alt="Juggling Lion Across Four Seasons"></a><br><a href="comparisons/lion-juggling-seasons-svg-comparison.md">Juggling Lion Across Four Seasons</a> · 👍 60</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gemini-4-trio-prompt-comparison"><img src="assets/thumbs/gemini-4-trio-prompt-comparison.jpg" width="200" alt="Gemini 4 Trio Prompt Comparison"></a><br><a href="comparisons/gemini-4-trio-prompt-comparison.md">Gemini 4 Trio Prompt Comparison</a> · 👍 59</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/temple-escape-comparison"><img src="assets/thumbs/temple-escape-comparison.jpg" width="200" alt="Temple Escape Game Comparison"></a><br><a href="comparisons/temple-escape-comparison.md">Temple Escape Game Comparison</a> · 👍 57</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-bicycle-comparison"><img src="assets/thumbs/pelican-bicycle-comparison.jpg" width="200" alt="Pelican Bicycle Test — GLM-5.4 vs Gemini vs Opus"></a><br><a href="comparisons/pelican-bicycle-comparison.md">Pelican Bicycle Test — GLM-5.4 vs Gemini vs Opus</a> · 👍 29</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nyc-3d-test-comparison"><img src="assets/thumbs/nyc-3d-test-comparison.jpg" width="200" alt="NYC 3D Scene Test"></a><br><a href="comparisons/nyc-3d-test-comparison.md">NYC 3D Scene Test</a> · 👍 22</td>
 </tr>
 </table>
 

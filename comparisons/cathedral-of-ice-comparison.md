@@ -6,7 +6,7 @@ Four models build the same ice cathedral scene, compared on look, cost and time.
 
 | | |
 |---|---|
-| Models | [Gemini 4 Hydrogen](../README.md) vs [Gemini 4 Carbon](https://github.com/evalcases/awesome-gemini-4-carbon-cases) vs [GPT-6.1 Sol](https://www.evalcases.com/models/gpt-6-1-sol) |
+| Models | [Gemini 4 Hydrogen](../README.md) vs [Gemini 4 Carbon](https://github.com/evalcases/awesome-gemini-4-carbon-cases) vs [GPT-6.1 Sol](https://github.com/evalcases/awesome-gpt-6-1-sol-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@EnvolDev](https://x.com/EnvolDev) |
 | Original post | 16k views · 148 likes · 9 reposts · 13 replies (as of 2026-12-07) |
