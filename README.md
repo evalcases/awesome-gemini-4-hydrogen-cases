@@ -42,8 +42,8 @@ The best real-world Gemini 4 Hydrogen outputs people posted, picked by [EvalCase
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-coastal-bicycle-ride"><img src="assets/thumbs/pelican-coastal-bicycle-ride.jpg" width="200" alt="Pelican Coastal Bicycle Ride"></a><br><a href="cases/pelican-coastal-bicycle-ride.md">Pelican Coastal Bicycle Ride</a> · 👍 89</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/taj-vice-open-world"><img src="assets/thumbs/taj-vice-open-world.jpg" width="200" alt="Taj Vice Open World"></a><br><a href="cases/taj-vice-open-world.md">Taj Vice Open World</a> · 👍 68</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/underwater-city-explorer"><img src="assets/thumbs/underwater-city-explorer.jpg" width="200" alt="Explorable Underwater City"></a><br><a href="cases/underwater-city-explorer.md">Explorable Underwater City</a> · 👍 68</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/taj-vice-open-world"><img src="assets/thumbs/taj-vice-open-world.jpg" width="200" alt="Taj Vice Open World"></a><br><a href="cases/taj-vice-open-world.md">Taj Vice Open World</a> · 👍 68</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/antigravity-one-shot-threejs-scene"><img src="assets/thumbs/antigravity-one-shot-threejs-scene.jpg" width="200" alt="One-Shot Three.js Scene"></a><br><a href="cases/antigravity-one-shot-threejs-scene.md">One-Shot Three.js Scene</a> · 👍 66</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sci-fi-mech-assembly-launch-threejs"><img src="assets/thumbs/sci-fi-mech-assembly-launch-threejs.jpg" width="200" alt="Sci-Fi Mech Assembly and Launch"></a><br><a href="cases/sci-fi-mech-assembly-launch-threejs.md">Sci-Fi Mech Assembly and Launch</a> · 👍 62</td>
 </tr>
