@@ -10,7 +10,7 @@ The author, with no prior 3D or Blender experience, used only Gemini 4 Hydrogen 
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@deweytn](https://x.com/deweytn) |
-| Original post | 11k views · 231 likes · 9 reposts · 114 bookmarks · 15 replies (as of 2026-12-15) |
+| Original post | 11k views · 231 likes · 9 reposts · 114 bookmarks · 15 replies (as of 2026-12-16) |
 
 ## Output
 
