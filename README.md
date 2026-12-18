@@ -66,7 +66,7 @@ The best real-world Gemini 4 Hydrogen outputs people posted, picked by [EvalCase
 </tr>
 </table>
 
-## Comparisons (25)
+## Comparisons (26)
 
 Gemini 4 Hydrogen side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -105,9 +105,10 @@ Gemini 4 Hydrogen side by side with other models. Each comparison also appears i
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lion-juggling-seasons-svg-comparison"><img src="assets/thumbs/lion-juggling-seasons-svg-comparison.jpg" width="200" alt="Juggling Lion Across Four Seasons"></a><br><a href="comparisons/lion-juggling-seasons-svg-comparison.md">Juggling Lion Across Four Seasons</a> · 👍 60</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gemini-4-trio-prompt-comparison"><img src="assets/thumbs/gemini-4-trio-prompt-comparison.jpg" width="200" alt="Gemini 4 Trio Prompt Comparison"></a><br><a href="comparisons/gemini-4-trio-prompt-comparison.md">Gemini 4 Trio Prompt Comparison</a> · 👍 59</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/temple-escape-comparison"><img src="assets/thumbs/temple-escape-comparison.jpg" width="200" alt="Temple Escape Game Comparison"></a><br><a href="comparisons/temple-escape-comparison.md">Temple Escape Game Comparison</a> · 👍 57</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-bicycle-comparison"><img src="assets/thumbs/pelican-bicycle-comparison.jpg" width="200" alt="Pelican Bicycle Test — GLM-5.4 vs Gemini vs Opus"></a><br><a href="comparisons/pelican-bicycle-comparison.md">Pelican Bicycle Test — GLM-5.4 vs Gemini vs Opus</a> · 👍 29</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/robot-vs-giant-cat-nyc-four-model-comparison"><img src="assets/thumbs/robot-vs-giant-cat-nyc-four-model-comparison.jpg" width="200" alt="Giant Robot vs Giant Ginger Cat in New York: Four-Model Comparison"></a><br><a href="comparisons/robot-vs-giant-cat-nyc-four-model-comparison.md">Giant Robot vs Giant Ginger Cat in New York: Four-Model Comparison</a> · 👍 24</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-bicycle-comparison"><img src="assets/thumbs/pelican-bicycle-comparison.jpg" width="200" alt="Pelican Bicycle Test — GLM-5.4 vs Gemini vs Opus"></a><br><a href="comparisons/pelican-bicycle-comparison.md">Pelican Bicycle Test — GLM-5.4 vs Gemini vs Opus</a> · 👍 29</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nyc-3d-test-comparison"><img src="assets/thumbs/nyc-3d-test-comparison.jpg" width="200" alt="NYC 3D Scene Test"></a><br><a href="comparisons/nyc-3d-test-comparison.md">NYC 3D Scene Test</a> · 👍 22</td>
 </tr>
 </table>
