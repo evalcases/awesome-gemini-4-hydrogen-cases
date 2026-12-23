@@ -6,7 +6,7 @@ The same 3D ship prompt given to Sonnet 5.5 and Hydrogen at extra-high reasoning
 
 | | |
 |---|---|
-| Models | [Claude Sonnet 5.5](https://www.evalcases.com/models/claude-sonnet-5-5) vs [Gemini 4 Hydrogen](../README.md) |
+| Models | [Claude Sonnet 5.5](https://github.com/evalcases/awesome-claude-sonnet-5-5-cases) vs [Gemini 4 Hydrogen](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@marcthecreatorr](https://x.com/marcthecreatorr) |
 | Original post | 16k views · 120 likes · 5 reposts · 37 replies (as of 2026-12-07) |

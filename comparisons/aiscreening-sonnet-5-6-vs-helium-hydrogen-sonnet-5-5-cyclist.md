@@ -6,7 +6,7 @@ Four-way side-by-side visual comparison of Claude Sonnet 5.6, Gemini 4 Helium, G
 
 | | |
 |---|---|
-| Models | [Claude Sonnet 5.6](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) vs [Gemini Helium](https://www.evalcases.com/models/gemini-helium) vs [Gemini 4 Hydrogen](../README.md) vs [Claude Sonnet 5.5](https://www.evalcases.com/models/claude-sonnet-5-5) |
+| Models | [Claude Sonnet 5.6](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) vs [Gemini Helium](https://www.evalcases.com/models/gemini-helium) vs [Gemini 4 Hydrogen](../README.md) vs [Claude Sonnet 5.5](https://github.com/evalcases/awesome-claude-sonnet-5-5-cases) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@AI_Screening](https://x.com/AI_Screening) |
 | Original post | 56k views · 109 likes · 2 reposts · 30 bookmarks · 4 replies (as of 2026-12-23) |
