@@ -8,12 +8,25 @@ The best real-world Gemini 4 Hydrogen outputs people posted, picked by [EvalCase
 **Released:** 2026-11-12  
 **On EvalCases:** https://www.evalcases.com/models/gemini-4-hydrogen
 
+## Featured with Full Prompts
+
+Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on any page below:
+
+- **[Full prompt included] Lesson Turned into a Learning Video** — Gemini 4 Hydrogen · Animation & video · [View & copy prompt](https://www.evalcases.com/cases/lesson-to-learning-video)
+- **[Full prompt included] Electric Motor Animation Comparison** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/electric-motor-animation-comparison)
+- **[Full prompt included] Ghibli-Style Tandem Ride SVG** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/ghibli-tandem-ride-svg)
+- **[Full prompt included] Pelican on a Zebra on a Horse SVG** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/pelican-zebra-horse-svg-comparison)
+- **[Full prompt included] Pelican Coastal Bicycle Ride** — Gemini 4 Hydrogen · 2D graphics · [View & copy prompt](https://www.evalcases.com/cases/pelican-coastal-bicycle-ride)
+- **[Full prompt included] Juggling Lion Across Four Seasons** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/lion-juggling-seasons-svg-comparison)
+- **[Full prompt included] Giant Robot vs Giant Ginger Cat in New York: Four-Model Comparison** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/robot-vs-giant-cat-nyc-four-model-comparison)
+- **[Full prompt included] NYC 3D Scene Test** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/nyc-3d-test-comparison)
+
 ## Cases (35)
 
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/futuristic-city-flythrough-threejs"><img src="assets/thumbs/futuristic-city-flythrough-threejs.jpg" width="200" alt="Futuristic City Flythrough"></a><br><a href="cases/futuristic-city-flythrough-threejs.md">Futuristic City Flythrough</a> · 👍 648</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lesson-to-learning-video"><img src="assets/thumbs/lesson-to-learning-video.jpg" width="200" alt="Lesson Turned into a Learning Video"></a><br><a href="cases/lesson-to-learning-video.md">Lesson Turned into a Learning Video</a> · 👍 559</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lesson-to-learning-video"><img src="assets/thumbs/lesson-to-learning-video.jpg" width="200" alt="Lesson Turned into a Learning Video"></a><br><a href="cases/lesson-to-learning-video.md">Lesson Turned into a Learning Video</a> · 👍 559<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/swarm-canvas-mini-apps"><img src="assets/thumbs/swarm-canvas-mini-apps.jpg" width="200" alt="Swarm-Built Canvas Mini-Apps"></a><br><a href="cases/swarm-canvas-mini-apps.md">Swarm-Built Canvas Mini-Apps</a> · 👍 487</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/deweytn-gemini-4-hydrogen-ruined-castle"><img src="assets/thumbs/deweytn-gemini-4-hydrogen-ruined-castle.jpg" width="200" alt="A Ruined Castle in Blender, Made with Gemini 4 Hydrogen"></a><br><a href="cases/deweytn-gemini-4-hydrogen-ruined-castle.md">A Ruined Castle in Blender, Made with Gemini 4 Hydrogen</a> · 👍 231</td>
 </tr>
@@ -39,7 +52,7 @@ The best real-world Gemini 4 Hydrogen outputs people posted, picked by [EvalCase
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/robin-flight-animation"><img src="assets/thumbs/robin-flight-animation.jpg" width="200" alt="Robin in Flight Animation"></a><br><a href="cases/robin-flight-animation.md">Robin in Flight Animation</a> · 👍 138</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/65-module-animated-scene"><img src="assets/thumbs/65-module-animated-scene.jpg" width="200" alt="65-Module Animated Scene"></a><br><a href="cases/65-module-animated-scene.md">65-Module Animated Scene</a> · 👍 112</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/grayscale-pirate-ship"><img src="assets/thumbs/grayscale-pirate-ship.jpg" width="200" alt="Grayscale Pirate Ship"></a><br><a href="cases/grayscale-pirate-ship.md">Grayscale Pirate Ship</a> · 👍 90</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-coastal-bicycle-ride"><img src="assets/thumbs/pelican-coastal-bicycle-ride.jpg" width="200" alt="Pelican Coastal Bicycle Ride"></a><br><a href="cases/pelican-coastal-bicycle-ride.md">Pelican Coastal Bicycle Ride</a> · 👍 89</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-coastal-bicycle-ride"><img src="assets/thumbs/pelican-coastal-bicycle-ride.jpg" width="200" alt="Pelican Coastal Bicycle Ride"></a><br><a href="cases/pelican-coastal-bicycle-ride.md">Pelican Coastal Bicycle Ride</a> · 👍 89<br><small>Full prompt included</small></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/underwater-city-explorer"><img src="assets/thumbs/underwater-city-explorer.jpg" width="200" alt="Explorable Underwater City"></a><br><a href="cases/underwater-city-explorer.md">Explorable Underwater City</a> · 👍 68</td>
@@ -72,8 +85,8 @@ Gemini 4 Hydrogen side by side with other models. Each comparison also appears i
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/electric-motor-animation-comparison"><img src="assets/thumbs/electric-motor-animation-comparison.jpg" width="200" alt="Electric Motor Animation Comparison"></a><br><a href="comparisons/electric-motor-animation-comparison.md">Electric Motor Animation Comparison</a> · 👍 497</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ghibli-tandem-ride-svg"><img src="assets/thumbs/ghibli-tandem-ride-svg.jpg" width="200" alt="Ghibli-Style Tandem Ride SVG"></a><br><a href="comparisons/ghibli-tandem-ride-svg.md">Ghibli-Style Tandem Ride SVG</a> · 👍 382</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/electric-motor-animation-comparison"><img src="assets/thumbs/electric-motor-animation-comparison.jpg" width="200" alt="Electric Motor Animation Comparison"></a><br><a href="comparisons/electric-motor-animation-comparison.md">Electric Motor Animation Comparison</a> · 👍 497<br><small>Full prompt included</small></td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ghibli-tandem-ride-svg"><img src="assets/thumbs/ghibli-tandem-ride-svg.jpg" width="200" alt="Ghibli-Style Tandem Ride SVG"></a><br><a href="comparisons/ghibli-tandem-ride-svg.md">Ghibli-Style Tandem Ride SVG</a> · 👍 382<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/rio-above-the-clouds-film-comparison"><img src="assets/thumbs/rio-above-the-clouds-film-comparison.jpg" width="200" alt="Rio Above the Clouds Film Comparison"></a><br><a href="comparisons/rio-above-the-clouds-film-comparison.md">Rio Above the Clouds Film Comparison</a> · 👍 344</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aiscreening-sonnet-5-6-vs-helium-hydrogen-sonnet-5-5-cyclist"><img src="assets/thumbs/aiscreening-sonnet-5-6-vs-helium-hydrogen-sonnet-5-5-cyclist.jpg" width="200" alt="Claude Sonnet 5.6 vs. Gemini 4 Helium vs. Hydrogen vs. Sonnet 5.5: Cyclist Comparison"></a><br><a href="comparisons/aiscreening-sonnet-5-6-vs-helium-hydrogen-sonnet-5-5-cyclist.md">Claude Sonnet 5.6 vs. Gemini 4 Helium vs. Hydrogen vs. Sonnet 5.5: Cyclist Comparison</a> · 👍 112</td>
 </tr>
@@ -81,7 +94,7 @@ Gemini 4 Hydrogen side by side with other models. Each comparison also appears i
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/horse-galloping-water-comparison"><img src="assets/thumbs/horse-galloping-water-comparison.jpg" width="200" alt="Horse Galloping Through Water Comparison"></a><br><a href="comparisons/horse-galloping-water-comparison.md">Horse Galloping Through Water Comparison</a> · 👍 164</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cathedral-of-ice-comparison"><img src="assets/thumbs/cathedral-of-ice-comparison.jpg" width="200" alt="Cathedral of Ice Comparison"></a><br><a href="comparisons/cathedral-of-ice-comparison.md">Cathedral of Ice Comparison</a> · 👍 148</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/up-house-test-comparison"><img src="assets/thumbs/up-house-test-comparison.jpg" width="200" alt="Up House Test Comparison"></a><br><a href="comparisons/up-house-test-comparison.md">Up House Test Comparison</a> · 👍 147</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-zebra-horse-svg-comparison"><img src="assets/thumbs/pelican-zebra-horse-svg-comparison.jpg" width="200" alt="Pelican on a Zebra on a Horse SVG"></a><br><a href="comparisons/pelican-zebra-horse-svg-comparison.md">Pelican on a Zebra on a Horse SVG</a> · 👍 133</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-zebra-horse-svg-comparison"><img src="assets/thumbs/pelican-zebra-horse-svg-comparison.jpg" width="200" alt="Pelican on a Zebra on a Horse SVG"></a><br><a href="comparisons/pelican-zebra-horse-svg-comparison.md">Pelican on a Zebra on a Horse SVG</a> · 👍 133<br><small>Full prompt included</small></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/stickman-vs-cursor-comparison"><img src="assets/thumbs/stickman-vs-cursor-comparison.jpg" width="200" alt="Stickman vs Cursor Animation"></a><br><a href="comparisons/stickman-vs-cursor-comparison.md">Stickman vs Cursor Animation</a> · 👍 133</td>
@@ -103,14 +116,14 @@ Gemini 4 Hydrogen side by side with other models. Each comparison also appears i
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chrome-dino-speedrun-comparison"><img src="assets/thumbs/chrome-dino-speedrun-comparison.jpg" width="200" alt="Chrome Dino Game Build Race"></a><br><a href="comparisons/chrome-dino-speedrun-comparison.md">Chrome Dino Game Build Race</a> · 👍 64</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lion-juggling-seasons-svg-comparison"><img src="assets/thumbs/lion-juggling-seasons-svg-comparison.jpg" width="200" alt="Juggling Lion Across Four Seasons"></a><br><a href="comparisons/lion-juggling-seasons-svg-comparison.md">Juggling Lion Across Four Seasons</a> · 👍 60</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lion-juggling-seasons-svg-comparison"><img src="assets/thumbs/lion-juggling-seasons-svg-comparison.jpg" width="200" alt="Juggling Lion Across Four Seasons"></a><br><a href="comparisons/lion-juggling-seasons-svg-comparison.md">Juggling Lion Across Four Seasons</a> · 👍 60<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gemini-4-trio-prompt-comparison"><img src="assets/thumbs/gemini-4-trio-prompt-comparison.jpg" width="200" alt="Gemini 4 Trio Prompt Comparison"></a><br><a href="comparisons/gemini-4-trio-prompt-comparison.md">Gemini 4 Trio Prompt Comparison</a> · 👍 59</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/temple-escape-comparison"><img src="assets/thumbs/temple-escape-comparison.jpg" width="200" alt="Temple Escape Game Comparison"></a><br><a href="comparisons/temple-escape-comparison.md">Temple Escape Game Comparison</a> · 👍 57</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/robot-vs-giant-cat-nyc-four-model-comparison"><img src="assets/thumbs/robot-vs-giant-cat-nyc-four-model-comparison.jpg" width="200" alt="Giant Robot vs Giant Ginger Cat in New York: Four-Model Comparison"></a><br><a href="comparisons/robot-vs-giant-cat-nyc-four-model-comparison.md">Giant Robot vs Giant Ginger Cat in New York: Four-Model Comparison</a> · 👍 24</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/robot-vs-giant-cat-nyc-four-model-comparison"><img src="assets/thumbs/robot-vs-giant-cat-nyc-four-model-comparison.jpg" width="200" alt="Giant Robot vs Giant Ginger Cat in New York: Four-Model Comparison"></a><br><a href="comparisons/robot-vs-giant-cat-nyc-four-model-comparison.md">Giant Robot vs Giant Ginger Cat in New York: Four-Model Comparison</a> · 👍 24<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-bicycle-comparison"><img src="assets/thumbs/pelican-bicycle-comparison.jpg" width="200" alt="Pelican Bicycle Test — GLM-5.4 vs Gemini vs Opus"></a><br><a href="comparisons/pelican-bicycle-comparison.md">Pelican Bicycle Test — GLM-5.4 vs Gemini vs Opus</a> · 👍 29</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nyc-3d-test-comparison"><img src="assets/thumbs/nyc-3d-test-comparison.jpg" width="200" alt="NYC 3D Scene Test"></a><br><a href="comparisons/nyc-3d-test-comparison.md">NYC 3D Scene Test</a> · 👍 22</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nyc-3d-test-comparison"><img src="assets/thumbs/nyc-3d-test-comparison.jpg" width="200" alt="NYC 3D Scene Test"></a><br><a href="comparisons/nyc-3d-test-comparison.md">NYC 3D Scene Test</a> · 👍 22<br><small>Full prompt included</small></td>
 </tr>
 </table>
 
